@@ -36,10 +36,8 @@ public class Module3Servlet extends HttpServlet {
 
         out.println("</table>");
 
-        out.println("<a href='module2'>← Предыдущий модуль</a>");
-        out.println("<a href='module4'>Следующий модуль →</a>");
-
-
+        out.println("<a href='module2'><img src='images/left.svg' alt='Предыдущий модуль'></a>");
+        out.println("<a href='module4'><img src='images/right.svg' alt='Следующий модуль'></a>");
         out.println("</body></html>");
     }
 

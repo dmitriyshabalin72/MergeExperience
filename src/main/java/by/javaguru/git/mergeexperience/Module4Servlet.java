@@ -23,6 +23,7 @@ public class Module4Servlet extends HttpServlet {
         PrintWriter out = response.getWriter();
         out.println("<html><body>");
         out.println("<h1>" + message + "</h1>");
+        out.println("<a href='module3'><img src='images/left.svg' alt='Предыдущий модуль'></a>");
         out.println("</body></html>");
     }
 
